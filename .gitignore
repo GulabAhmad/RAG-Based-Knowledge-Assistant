@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Vector DB & Runtime Caches (can be regenerated from data/documents)
+data/vector_store/
+*.sqlite3
+
+# Next.js / Node
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

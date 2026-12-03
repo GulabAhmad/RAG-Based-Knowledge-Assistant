@@ -1,0 +1,10 @@
+analyte,low_critical,high_critical,units,max_callback_minutes,escalation_rule
+Serum Potassium,< 2.8,> 6.2,mmol/L,15,Direct MD read-back; STAT 12-lead ECG recommended
+Serum Sodium,< 120,> 160,mmol/L,15,Direct MD read-back; assess neurological status
+Blood Glucose (Adult),< 45,> 500,mg/dL,15,Direct MD and bedside RN notification
+Serum Lactate,N/A,>= 4.0,mmol/L,15,Trigger Code Sepsis review and ICU consult per MGH-CLN-001
+Hemoglobin,< 6.5,> 20.0,g/dL,15,Direct MD read-back; verify type and screen
+Platelet Count,< 30000,> 1000000,/uL,15,Hold anticoagulants pending MD order
+INR (Coagulation),N/A,> 5.0,ratio,15,Direct MD read-back; evaluate reversal agent
+High-Sensitivity Troponin I,N/A,> 52 (M) / > 34 (F),ng/L,15,Immediate Cardiology/ED evaluation for ACS
+Blood Culture (Positive Gram Stain),N/A,Any organism,positive,15,Notify MD and Infection Prevention within 15 minutes

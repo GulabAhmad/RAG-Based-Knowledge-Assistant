@@ -1,0 +1,29 @@
+{
+  "query_count": 18,
+  "modes": {
+    "dense": {
+      "hit_at_1": 0.9444,
+      "hit_at_3": 1.0,
+      "mrr_at_3": 0.9722,
+      "avg_latency_ms": 0.533
+    },
+    "bm25": {
+      "hit_at_1": 0.8889,
+      "hit_at_3": 1.0,
+      "mrr_at_3": 0.9444,
+      "avg_latency_ms": 4.707
+    },
+    "hybrid": {
+      "hit_at_1": 0.9444,
+      "hit_at_3": 1.0,
+      "mrr_at_3": 0.9722,
+      "avg_latency_ms": 4.821
+    }
+  },
+  "verifications": {
+    "metadata_filter_passed": true,
+    "status_filter_passed": true,
+    "relevance_threshold_rejection_passed": true,
+    "pre_retrieval_rbac_passed": true
+  }
+}

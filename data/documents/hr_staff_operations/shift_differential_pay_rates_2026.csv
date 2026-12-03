@@ -1,0 +1,9 @@
+differential_code,pay_category,eligible_roles,rate_or_multiplier,applicable_hours,stackable
+DIFF-EVE,Evening Shift Differential,"RN, LPN, RT, Lab Tech, Rad Tech",+$3.50/hr,3:00 PM - 11:00 PM Mon-Fri,Yes with Weekend
+DIFF-NGT,Night Shift Differential,"RN, LPN, RT, Lab Tech, Rad Tech",+$6.00/hr,7:00 PM - 7:00 AM,Yes with Weekend
+DIFF-WKD,Weekend Differential,All Clinical Non-Exempt Staff,+$4.25/hr,Fri 7:00 PM - Mon 7:00 AM,Yes with Evening/Night
+DIFF-CHG,Charge Nurse Premium,Designated Shift Charge RN,+$3.00/hr,Hours assigned as Charge RN,Yes
+DIFF-PRC,Clinical Preceptor Pay,RN/Allied Health Preceptors,+$2.50/hr,Hours actively precepting new hire,Yes
+DIFF-OCL,On-Call Standby Pay,"OR, Cath Lab, IT, Facilities",$6.50/hr standby,Scheduled off-site standby,No
+DIFF-CBK,Call-Back Pay (Activated from On-Call),"OR, Cath Lab, IT, Facilities",1.5x base (min 2 hrs),When called in to hospital,Replaces standby
+DIFF-HOL,Recognized Hospital Holiday Pay,All Non-Exempt Staff,1.5x base + 8 hrs holiday,"6 major holidays (New Year, Memorial, July 4, Labor, Thanksgiving, Christmas)",Yes with Night/Weekend

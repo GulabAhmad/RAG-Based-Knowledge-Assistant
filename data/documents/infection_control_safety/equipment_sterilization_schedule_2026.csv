@@ -1,0 +1,7 @@
+equipment_category,spaulding_class,reprocessing_method,cycle_parameters,bi_test_frequency,storage_rule
+Surgical Instruments (Stainless Steel),Critical,Steam Autoclave (Pre-vacuum),132 C (270 F) for 4 min; 30 min dry,Daily + every implant load,Event-related sterility; inspect wrap integrity
+Heat-Sensitive Laparoscopes,Critical,Hydrogen Peroxide Gas Plasma (STERRAD),50 C for 45 min,Daily + every implant load,"Store in climate-controlled CSPD (20-23 C, 30-60% RH)"
+Flexible GI Endoscopes,Semi-Critical,High-Level Disinfection (Automated AER),OPA or Peracetic Acid per IFU,Minimum Effective Concentration every cycle,Hang vertically in HEPA-filtered drying cabinet; max 7 days
+Transesophageal Echo (TEE) Probes,Semi-Critical,High-Level Disinfection (Trophon/AER),Automated H2O2 mist 7 min,Every cycle chemical indicator,Store in clean protective sheath; log probe ID
+Ventilator Circuits,Semi-Critical,Single-Patient Disposable,Discard after patient discharge,N/A,Do not reprocess disposable circuits
+Blood Pressure Cuffs & Stethoscopes,Non-Critical,Low-Level Disinfection,EPA hospital disinfectant wipe; 2-min wet contact,Between every patient,Dedicated single-patient gear in Contact Isolation rooms

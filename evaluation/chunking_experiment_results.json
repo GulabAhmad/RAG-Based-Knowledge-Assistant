@@ -1,0 +1,61 @@
+{
+  "embedding_model": "text-embedding-3-large",
+  "dev_query_count": 15,
+  "document_count": 30,
+  "configurations": [
+    {
+      "config": "A",
+      "chunk_size": 300,
+      "chunk_overlap": 50,
+      "total_chunks": 222,
+      "avg_chunk_chars": 204.9,
+      "min_chunk_chars": 12,
+      "max_chunk_chars": 299,
+      "indexing_time_ms": 2987.9,
+      "hit_at_1": 0.9333,
+      "hit_at_3": 1.0,
+      "mrr_at_3": 0.9667,
+      "avg_top1_similarity": 0.7112,
+      "top1_evidence_completeness": 0.7356,
+      "avg_search_latency_ms": 1.538
+    },
+    {
+      "config": "B",
+      "chunk_size": 600,
+      "chunk_overlap": 100,
+      "total_chunks": 103,
+      "avg_chunk_chars": 458.4,
+      "min_chunk_chars": 69,
+      "max_chunk_chars": 600,
+      "indexing_time_ms": 1208.6,
+      "hit_at_1": 1.0,
+      "hit_at_3": 1.0,
+      "mrr_at_3": 1.0,
+      "avg_top1_similarity": 0.6629,
+      "top1_evidence_completeness": 0.88,
+      "avg_search_latency_ms": 0.694
+    },
+    {
+      "config": "C",
+      "chunk_size": 1000,
+      "chunk_overlap": 150,
+      "total_chunks": 64,
+      "avg_chunk_chars": 720.4,
+      "min_chunk_chars": 212,
+      "max_chunk_chars": 996,
+      "indexing_time_ms": 1451.3,
+      "hit_at_1": 1.0,
+      "hit_at_3": 1.0,
+      "mrr_at_3": 1.0,
+      "avg_top1_similarity": 0.6349,
+      "top1_evidence_completeness": 0.8444,
+      "avg_search_latency_ms": 0.184
+    }
+  ],
+  "selected_config": {
+    "config": "B",
+    "chunk_size": 600,
+    "chunk_overlap": 100,
+    "justification": "Config B (chunk_size=600, overlap=100) achieved the best balance of retrieval ranking (Hit@1=1.0, Hit@3=1.0, MRR@3=1.0) and top-1 evidence completeness (0.88) across 103 chunks."
+  }
+}

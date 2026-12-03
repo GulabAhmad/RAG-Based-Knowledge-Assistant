@@ -1,0 +1,12 @@
+service_code,service_name,department,standard_charge_usd,self_pay_discount_pct,charity_care_eligible,notes
+ADM-101,Emergency Department Visit Level 3,Emergency,850,40%,Yes,EMTALA screening always provided regardless of payment
+ADM-102,Emergency Department Visit Level 5 (Critical),Emergency,2400,40%,Yes,Includes trauma bay stabilization
+ADM-201,General Med-Surg Inpatient Room (Per Day),Inpatient,1950,35%,Yes,Private room standard; meals and nursing included
+ADM-202,Intensive Care Unit Bed (Per Day),ICU,5200,35%,Yes,Continuous hemodynamic monitoring included
+ADM-301,Outpatient Specialist Consultation,Outpatient,275,30%,Yes,Co-pay collected at registration unless waived
+ADM-401,Diagnostic Chest X-Ray (2 Views),Radiology,320,45%,Yes,Radiologist interpretation billed jointly
+ADM-402,Brain MRI Without Contrast,Radiology,1850,45%,Yes,Requires 72-hour insurance pre-authorization for elective
+ADM-501,Comprehensive Metabolic Panel (CMP),Laboratory,145,50%,Yes,Turnaround time 4 hours routine; 45 minutes STAT
+ADM-601,Financial Assistance Tier A (<=200% FPL),Billing,0,100%,Yes,100% charity care write-off on medically necessary services
+ADM-602,Financial Assistance Tier B (201%-300% FPL),Billing,0,75%,Yes,75% balance reduction; interest-free 24-month payment plan
+ADM-603,Financial Assistance Tier C (301%-400% FPL),Billing,0,50%,Yes,50% balance reduction; interest-free 18-month payment plan

@@ -1,0 +1,9 @@
+code_name,plain_language_alert,emergency_type,dial_extension,lead_responder,immediate_action
+Code Blue,Medical Emergency - Cardiac Arrest,Adult cardiac or respiratory arrest,5555,ICU Rapid Response Team,Start CPR immediately; bring crash cart and AED
+Code Red,Facility Alert - Fire,Active fire or smoke detected,5555,Facilities & Fire Safety,"Follow RACE: Rescue, Alarm, Contain, Extinguish/Evacuate"
+Code Silver,Security Alert - Active Threat,Weapon or active shooter on premises,5555,Hospital Security & Police,"Run, Hide, Fight; lock clinical unit doors"
+Code Pink,Security Alert - Infant Abduction,Missing infant or child,5555,Hospital Security,Lock all perimeter exits and stairwells; inspect large bags
+Code Stroke,Clinical Alert - Acute Stroke,Suspected acute ischemic/hemorrhagic stroke,5555,Neurology & ED Stroke Team,Expedite to CT Scanner Bay 1; check blood glucose STAT
+Code Sepsis,Clinical Alert - Severe Sepsis,Positive sepsis screen with organ dysfunction,5555,Attending MD & Rapid Response,"Initiate 1-Hour Sepsis Bundle (lactate, cultures, antibiotics, fluids)"
+Code Orange,Facility Alert - Hazardous Spill,"Chemical, biological, or radiological spill",5555,HazMat Decontamination Team,Isolate affected zone; activate ED outdoor decon shower
+Code Triage,Facility Alert - Mass Casualty,External disaster with >10 simultaneous casualties,5555,Hospital Incident Commander,Activate Hospital Command Center; suspend elective surgeries
